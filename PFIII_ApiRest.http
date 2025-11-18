@@ -1,0 +1,6 @@
+@PFIII_ApiRest_HostAddress = http://localhost:5279
+
+GET {{PFIII_ApiRest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
